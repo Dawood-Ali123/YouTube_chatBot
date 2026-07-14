@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+.streamlit/
+venv/
+__pycache__/
+*.pyc
+.env
+Youtube_vectore_db/
