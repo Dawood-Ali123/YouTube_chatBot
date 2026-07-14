@@ -9,3 +9,4 @@ python-dotenv
 yt-dlp
 pytube
 youtube-transcript-api
+sentence-transformers
